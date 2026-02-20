@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "Boerewors Roll",
+    "category": "Beef",
+    "price": 45,
+    "description": "Grilled boerewors in a roll with tomato sauce and mustard"
+  },
+  {
+    "id": 2,
+    "name": "Bobotie",
+    "category": "Beef",
+    "price": 85,
+    "description": "Spiced mince bake with egg custard topping"
+  },
+  {
+    "id": 3,
+    "name": "Biltong Board",
+    "category": "Beef",
+    "price": 95,
+    "description": "Sliced biltong and droëwors served with cheddar"
+  },
+  {
+    "id": 4,
+    "name": "Beef Potjie",
+    "category": "Beef",
+    "price": 110,
+    "description": "Slow-cooked beef stew with vegetables in a cast iron pot"
+  },
+  {
+    "id": 5,
+    "name": "Peri-Peri Chicken",
+    "category": "Chicken",
+    "price": 89,
+    "description": "Flame-grilled chicken with spicy peri-peri sauce"
+  },
+  {
+    "id": 6,
+    "name": "Chicken Braai",
+    "category": "Chicken",
+    "price": 75,
+    "description": "Braai'd chicken pieces served with chakalaka"
+  },
+  {
+    "id": 7,
+    "name": "Bunny Chow (Chicken)",
+    "category": "Chicken",
+    "price": 65,
+    "description": "Hollowed bread loaf filled with spicy chicken curry"
+  },
+  {
+    "id": 8,
+    "name": "Chicken Sosaties",
+    "category": "Chicken",
+    "price": 70,
+    "description": "Grilled chicken skewers with apricot glaze"
+  },
+  {
+    "id": 9,
+    "name": "Cape Malay Fish Curry",
+    "category": "Fish",
+    "price": 95,
+    "description": "Mild fish curry served with rice and sambals"
+  },
+  {
+    "id": 10,
+    "name": "Snoek Braai",
+    "category": "Fish",
+    "price": 105,
+    "description": "Whole snoek grilled with apricot jam glaze"
+  },
+  {
+    "id": 11,
+    "name": "Fish and Slap Chips",
+    "category": "Fish",
+    "price": 60,
+    "description": "Hake and thick-cut slap chips with vinegar"
+  },
+  {
+    "id": 12,
+    "name": "Chakalaka & Pap",
+    "category": "Vegetarian",
+    "price": 40,
+    "description": "Spicy vegetable relish served with maize meal"
+  },
+  {
+    "id": 13,
+    "name": "Mielie Bread",
+    "category": "Vegetarian",
+    "price": 30,
+    "description": "Sweet corn bread baked in a pot"
+  },
+  {
+    "id": 14,
+    "name": "Roosterkoek",
+    "category": "Vegetarian",
+    "price": 25,
+    "description": "Braai'd bread rolls with garlic butter"
+  },
+  {
+    "id": 15,
+    "name": "Pap & Sous",
+    "category": "Vegetarian",
+    "price": 35,
+    "description": "Maize meal porridge with tomato and onion sauce"
+  },
+  {
+    "id": 16,
+    "name": "Lamb Potjie",
+    "category": "Lamb",
+    "price": 120,
+    "description": "Slow-cooked lamb with vegetables in a potjie pot"
+  },
+  {
+    "id": 17,
+    "name": "Lamb Sosaties",
+    "category": "Lamb",
+    "price": 90,
+    "description": "Skewered lamb with dried apricots and curry"
+  },
+  {
+    "id": 18,
+    "name": "Lamb Chops",
+    "category": "Lamb",
+    "price": 130,
+    "description": "Braai'd lamb chops served with mint sauce"
+  },
+  {
+    "id": 19,
+    "name": "Bunny Chow (Beef)",
+    "category": "Beef",
+    "price": 70,
+    "description": "Traditional Durban-style beef curry served in hollowed bread"
+  },
+  {
+    "id": 20,
+    "name": "Boerewors & Pap",
+    "category": "Beef",
+    "price": 80,
+    "description": "Grilled boerewors served with pap and chakalaka"
+  },
+  {
+    "id": 21,
+    "name": "Smoked Snoek Pâté",
+    "category": "Fish",
+    "price": 85,
+    "description": "Smoked snoek spread served with toasted roosterkoek"
+  },
+  {
+    "id": 22,
+    "name": "Grilled Kingklip",
+    "category": "Fish",
+    "price": 125,
+    "description": "Grilled kingklip fillet with lemon butter sauce"
+  },
+  {
+    "id": 23,
+    "name": "Spinach & Feta Vetkoek",
+    "category": "Vegetarian",
+    "price": 45,
+    "description": "Fried dough filled with creamy spinach and feta"
+  },
+  {
+    "id": 24,
+    "name": "Three Bean Chakalaka Bowl",
+    "category": "Vegetarian",
+    "price": 55,
+    "description": "Hearty chakalaka made with mixed beans and served with rice"
+  },
+  {
+    "id": 25,
+    "name": "Oxtail Potjie",
+    "category": "Beef",
+    "price": 135,
+    "description": "Slow-cooked oxtail stew with carrots and potatoes"
+  },
+  {
+    "id": 26,
+    "name": "Cape Malay Lamb Curry",
+    "category": "Lamb",
+    "price": 125,
+    "description": "Fragrant lamb curry with Cape Malay spices"
+  },
+  {
+    "id": 27,
+    "name": "Grilled Chicken Livers",
+    "category": "Chicken",
+    "price": 60,
+    "description": "Spicy peri-peri chicken livers served with toasted bread"
+  },
+  {
+    "id": 28,
+    "name": "Malva Pudding",
+    "category": "Dessert",
+    "price": 50,
+    "description": "Warm sponge pudding served with custard"
+  },
+  {
+    "id": 29,
+    "name": "Milk Tart (Melktert)",
+    "category": "Dessert",
+    "price": 45,
+    "description": "Traditional South African milk tart with cinnamon"
+  },
+  {
+    "id": 30,
+    "name": "Koeksisters",
+    "category": "Dessert",
+    "price": 35,
+    "description": "Sweet syrup-soaked braided dough pastries"
+  }
+]
